@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="132" height="44" viewBox="0 0 132 44" role="img" aria-labelledby="title">
   <title id="title">English</title>
   <path d="M1 43V17A16 16 0 0 1 17 1h98a16 16 0 0 1 16 16v26" fill="transparent" stroke="#55c5e8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="66" y="29" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="600" fill="#176b87">English</text>
+  <text x="66" y="29" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="900" fill="#176b87">English</text>
 </svg>
